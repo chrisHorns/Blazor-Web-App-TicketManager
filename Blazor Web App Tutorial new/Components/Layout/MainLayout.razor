@@ -1,0 +1,32 @@
+﻿@inherits LayoutComponentBase
+
+<header class="main-header">
+	<div class="header-inner">
+		<div class="header-brand">
+			<!-- Optional: Logo -->
+			<!-- <img src="images/logo.png" alt="Logo" class="header-logo" /> -->
+			<span class="header-title">Meine Blazor App</span>
+		</div>
+
+		<nav class="header-nav">
+			<NavLink href="" Match="NavLinkMatch.All">Start</NavLink>
+			<NavLink href="counter">Counter</NavLink>
+			<NavLink href="fetchdata">Daten</NavLink>
+		</nav>
+
+		<div class="header-actions">
+			<button class="btn-primary">Login</button>
+		</div>
+	</div>
+</header>
+
+<div class="layout-body">
+	<aside class="sidebar">
+		<NavMenu />
+	</aside>
+
+	<main class="main-content">
+		@Body
+	</main>
+</div>
+
